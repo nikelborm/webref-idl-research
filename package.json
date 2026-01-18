@@ -1,0 +1,17 @@
+{
+  "name": "tmp.gsesi1wjmb",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@types/webidl2": "^24.4.3",
+    "@webref/idl": "^3.71.0",
+    "effect": "^3.19.14"
+  }
+}
